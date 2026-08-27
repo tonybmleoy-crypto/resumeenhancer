@@ -1,0 +1,5 @@
+# Shell scripts must keep LF endings regardless of the checking-out
+# machine's core.autocrlf — a CRLF shebang line breaks execution on
+# macOS/Linux.
+*.sh text eol=lf
+*.command text eol=lf

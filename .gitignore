@@ -39,6 +39,7 @@ yarn-error.log*
 # portable app packaging
 /dist
 /.cache
+/.mac-build
 
 # typescript
 *.tsbuildinfo
